@@ -10,7 +10,7 @@ test.describe('SportAdmin Demo - E2E & API', () => {
 
   test('UI-test: Verifiera att startsidan laddar korrekt', async ({ page }) => {
     await page.goto('https://playwright.dev');
-    await expect(page).toHaveTitle(/Playwright/);
+    await expect(page).toHaveTitle(/Playwrightnew/);
     await expect(page.getByRole('link', { name: 'Get started' })).toBeVisible();
   });
 
